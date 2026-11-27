@@ -1,0 +1,2 @@
+override Rhigh for right -> fixture where x in [5,10)
+   affine [1,0,7.2;0,-1,9] error 0.02

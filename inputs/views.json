@@ -1,0 +1,59 @@
+{
+  "requests": [
+    {
+      "id": "overview",
+      "use": "preview",
+      "tolerance_mm": 0.75,
+      "allow_ambiguous": true,
+      "tile": [
+        4,
+        3
+      ]
+    },
+    {
+      "id": "measure",
+      "use": "registration",
+      "tolerance_mm": 0.05,
+      "allow_ambiguous": false,
+      "tile": [
+        3,
+        7
+      ]
+    }
+  ],
+  "points": [
+    [
+      1,
+      1
+    ],
+    [
+      8,
+      4
+    ],
+    [
+      11,
+      4
+    ],
+    [
+      12,
+      4
+    ],
+    [
+      16.5,
+      8
+    ]
+  ],
+  "editions": {
+    "published": [
+      "declarations/mosaic.coords"
+    ],
+    "recalibrated": [
+      "declarations/mosaic.coords",
+      "declarations/revised.coords"
+    ],
+    "flattened": [
+      "declarations/mosaic.coords",
+      "declarations/singular.coords"
+    ]
+  }
+}

@@ -1,9 +1,9 @@
 {
   "files": {
-    "bench.json": "b114a0deaed1c519145401834e2d541310aaf3243a54e005e7f74edfbbf12d15",
-    "episodes/reconcile.json": "135f99432f04fc938e5e8db3c4c1b730dfcbc21dd9b04620bb57c9611e0ea197",
-    "episodes/standard.json": "77dbe265bff5cc3233b7cdea63bb74433861afa6a352beed2272f2ec15f0e38e",
-    "recipes/conflicting.recipe": "73fbf8cc54051a9cc7415f5790fe9075979b453325d58d6cc35ddbe619b9c03d",
-    "recipes/standard.recipe": "d8d8bf455b55610c0348653a198cec024dc316d83ee251c780aab6507b9c2b12"
+    "declarations/mosaic.coords": "0491e3c9607a2ba4c001baac664603bb310699842d21aaf56475a3ea12d7b876",
+    "declarations/revised.coords": "60f46fdec853f93f1e79980e3b0be67b981d86d2d5cdf40e2e3b43ed0b77ebe9",
+    "declarations/singular.coords": "580017d0a6beef25f37968ba7508825bae6c3fbf05911b348aa936706bad325f",
+    "scans.json": "2625814178871cd4f484319bdd4cf795747ae6d3741c9b17099ee0b576bc0947",
+    "views.json": "a90eb02983a853bd88dee1231cdbe70d30ac62c0b87430beab84b69073e11c32"
   }
 }

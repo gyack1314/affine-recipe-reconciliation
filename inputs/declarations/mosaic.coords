@@ -1,0 +1,10 @@
+space left axes(+x,+y) unit px origin center bounds [0,10) x [0,10)
+space right axes(+x,-y) unit px origin corner bounds [0,10) x [0,10)
+space fixture axes(+x,+y) unit mm origin mark bounds [0,17) x [0,10)
+space display axes(+x,+y) unit mm origin mark bounds [0,17) x [0,10)
+transform L: left -> fixture affine [1,0,0;0,1,0] error 0.01
+transform Rlow: right -> fixture where x in [0,5) affine [1,0,7;0,-1,9] error 0.02
+transform Rhigh: right -> fixture where x in [5,10) affine [-1,0,17;0,-1,9] error 0.02
+transform flat: fixture -> display affine [1,0,0;0,1,0] error 0
+transform Rdirect: right -> display where x in [4,7) affine [1,0,7;0,-1,9] error 0.02
+map mosaic from left,right to display
