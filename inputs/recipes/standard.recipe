@@ -1,0 +1,11 @@
+recipe split_and_send(T-04: 60 ml) {
+  split T-04 into main: 40 ml, check: 20 ml
+  call verify(borrow check)
+  send main to archive {
+    ok: finish main
+    not_done: return main
+    uncertain: reconcile main
+  }
+  send check to counter
+}
+proc verify(borrow s) { take_reading s; release s }
